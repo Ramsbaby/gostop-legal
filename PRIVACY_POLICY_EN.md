@@ -1,14 +1,16 @@
 # Privacy Policy
 
 > **AI GoStop (3 Players)**  
-> Effective Date: 2026-06-03  
-> Version: 1.2
+> Effective Date: 2026-12-08  
+> Version: 1.3
 
 ---
 
 ## 0. Summary
 
-This app has **no sign-up or social login feature.** Your nickname, game records, and virtual currency are stored **only on your device** and are not transmitted to our servers. The information we process is limited to (1) app analytics, crash diagnostics, and advertising ID, and (2) purchase records arising from in-app purchases/subscriptions. **Actual payment methods (card numbers, etc.) are processed by Google Play/App Store and are not stored by us.**
+This app has **no sign-up or social login feature.** Your nickname, game records, and virtual currency are stored in the app storage on your device. Separately, analytics events (such as game results, scores, turn counts, play time, and level) and crash diagnostics may be sent to Firebase. If Android system backup applies, your app data may be backed up according to your device backup settings.
+
+**This version shows no ads and offers no in-app purchases or subscriptions.** The information we process is limited to app analytics, crash diagnostics, and device identifiers (app-instance ID, advertising ID). We do not collect payment methods or purchase records because there is no payment feature. The AI Coach runs on your device and does not send information to any external server.
 
 ---
 
@@ -18,20 +20,19 @@ This app has **no sign-up or social login feature.** Your nickname, game records
 - Device information (OS version, device model, language)
 - App usage data (screen navigation, gameplay statistics — Firebase Analytics)
 - Crash logs and diagnostic data (Firebase Crashlytics)
-- Advertising ID (AD ID — for personalized ads; can be reset/limited in device settings)
 - App-instance identifier (auto-generated ID used to distinguish analytics/crash reports per device)
-
-### On In-App Purchase / Subscription
-- Purchased product ID (e.g., virtual-currency packs, premium membership, premium pass subscription), subscription status, store transaction identifier
-- **Actual payment information (card number, account, etc.) is processed by Google Play/App Store; we do not collect or store it.**
+- Advertising ID (AD ID) — this app does not show ads. However, a Google advertising library (Google Mobile Ads SDK) is included in the app and the advertising-ID permission is declared, so Firebase Analytics and that library may read the advertising ID. While ads are turned off the app does not request ads, but we cannot block everything the library does automatically at startup. You can reset or delete your advertising ID in device settings.
 
 ### Optional
 - Email address — provided only when you contact us (ms6698@naver.com); not collected automatically by the app.
 
-### Stored on Device (not collected by us)
-- Nickname, game records, level, virtual currency, and settings are stored **only on your device** and are not transmitted to or collected by us.
+### Information You Send Yourself
+- Bug report: you can create a report package in the app (app version, device type, game-round record, app log, screenshot). The app does not send it to our server automatically; it is passed only to the app you pick yourself on your device share screen (for example, email). It contains no name, contact, or account information.
 
-> This app has no social login or sign-up. We do not collect your name, phone number, address, location, contact list, photos, or real-name payment information.
+### Stored on Device (not collected by us)
+- Nickname, game records, level, virtual currency, and settings are kept in the app storage on your device. Analytics events about game results and level are separate from this; keeping the original data on your device does not mean analytics events are not sent.
+
+> This app has no social login or sign-up. We do not collect your name, phone number, address, location, contact list, photos, or payment information.
 
 ---
 
@@ -39,10 +40,8 @@ This app has **no sign-up or social login feature.** Your nickname, game records
 
 | Purpose | Data Used | Tool |
 |---------|-----------|------|
-| Service improvement / usage statistics | App usage data, device info | Firebase Analytics |
+| Service improvement / usage statistics | App usage data, device info, app-instance ID, advertising ID (for analytics) | Firebase Analytics |
 | Crash diagnostics | Crash logs, diagnostic data | Firebase Crashlytics |
-| Personalized advertising | Advertising ID (AD ID) | Google AdMob |
-| In-app purchase / subscription | Product ID, subscription status, transaction identifier | Google Play / App Store billing |
 | Customer support | Inquiry content and email you send us | Email |
 
 ---
@@ -51,9 +50,7 @@ This app has **no sign-up or social login feature.** Your nickname, game records
 
 | Data Type | Retention Period |
 |-----------|-----------------|
-| App usage / crash analytics data | Retained per Firebase default retention policy, then auto-deleted |
-| Advertising ID | Until the advertising purpose is fulfilled (refreshed immediately when you reset it on your device) |
-| In-app purchase / subscription records | 5 years (Korean Act on Consumer Protection in Electronic Commerce) |
+| App usage / crash analytics data / identifiers | Retained per Firebase default retention policy, then auto-deleted |
 | Support email and content | 3 years after the inquiry is resolved |
 
 ---
@@ -68,8 +65,7 @@ We do not provide your personal data to third parties, except for lawful request
 
 | Service Provider | Purpose |
 |-----------------|---------|
-| Google LLC | Firebase Analytics & Crashlytics (app analytics, crash diagnostics), Google AdMob (ad delivery) |
-| Google Play / Apple App Store | In-app purchase & subscription processing |
+| Google LLC | Firebase Analytics & Crashlytics (app analytics, crash diagnostics) |
 
 Entrusted providers comply with applicable data protection laws and are prohibited from using the data for any other purpose.
 
@@ -77,10 +73,10 @@ Entrusted providers comply with applicable data protection laws and are prohibit
 
 ## 6. Your Rights
 
-- **Opt out of personalized ads / reset advertising ID**: Device Settings → Privacy (Ads) → Reset advertising ID or turn off ad personalization
-- **Manage / refund purchases & subscriptions**: governed by each store's (Google Play/App Store) subscription-management and refund policies.
-- **Questions about analytics data**: contact ms6698@naver.com
-- The identifying data we hold is limited to the automatically collected and purchase-record items above; related access/deletion requests are handled via email.
+- **Reset or delete advertising ID**: Device Settings → Privacy (Ads) → Reset or delete advertising ID
+- **Delete on-device data**: uninstalling the app deletes the game data stored on your device.
+- **Questions, access, or deletion requests about analytics data**: contact ms6698@naver.com
+- The identifying data we hold is limited to the automatically collected items above; related requests are handled via email.
 
 **Contact:** ms6698@naver.com
 
@@ -88,7 +84,7 @@ Entrusted providers comply with applicable data protection laws and are prohibit
 
 ## 7. Data Security
 
-We use HTTPS/TLS encrypted transmission. Analytics/crash data is processed via Google Firebase's secure infrastructure, and payments are processed by the stores' secure billing systems.
+We use HTTPS/TLS encrypted transmission. Analytics/crash data is processed via Google Firebase's secure infrastructure.
 
 ---
 
@@ -100,7 +96,7 @@ This service is not directed to children under 14 (content rating includes simul
 
 ## 9. Changes to This Policy
 
-We may update this Privacy Policy from time to time. Changes are announced on this page, and significant changes are also announced in-app.
+We may update this Privacy Policy from time to time. Changes are announced on this page, and significant changes are also announced in-app. If we introduce ads or in-app purchases later, we will update this policy first.
 
 ---
 
@@ -113,4 +109,14 @@ We may update this Privacy Policy from time to time. Changes are announced on th
 
 ---
 
-*Last Updated: 2026-06-03*
+## 11. Revision History
+
+| Version | Effective Date | Summary |
+|---------|----------------|---------|
+| 1.3 | 2026-12-08 | Removed in-app purchase, subscription, personalized ads, and purchase-record items (no purchases or ads now); disclosed the advertising ID and the ad library; separated analytics events from on-device storage; added bug report and AI Coach details; promised to revise this policy before introducing ads or purchases |
+| 1.2 | 2026-06-03 | Added in-app purchase and subscription items |
+| 1.1 | Earlier | Corrected to match the data actually collected in v1.0.0 |
+
+---
+
+*Last Updated: 2026-12-08*

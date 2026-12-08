@@ -1,8 +1,8 @@
-﻿# Terms of Service
+# Terms of Service
 
 > **AI GoStop (3 Players)**  
-> Effective Date: 2026-01-04  
-> Version: 1.0
+> Effective Date: 2026-12-08  
+> Version: 1.1
 
 ---
 
@@ -22,21 +22,21 @@ ramsbaby ("we", "us") provides:
 
 ---
 
-## 3. Virtual Currency & Purchases
+## 3. Virtual Currency
 
 ### Game Money
 - Game Money is virtual currency used only within the Service
-- Game Money **cannot** be exchanged for real money
-- Game Money **cannot** be transferred between users
+- Game Money **cannot** be exchanged for cash or goods, and **cannot** be transferred between users
+- We do not sell Game Money. Buying or selling Game Money is prohibited by these Terms, and violating this may result in legal liability under applicable law.
 
-### In-App Purchases
-- Purchases are processed through Google Play or App Store
-- All purchases are subject to platform policies
+### How to Earn Game Money
+- Game settlements, daily attendance, daily missions, achievements, weekly rewards, Lucky Boxes, and one free Roulette spin per day. Extra Roulette spins cost Game Money. Reward odds are shown in the in-app Help.
 
-### Refunds
-- Refund requests within 7 days of purchase (unused items) may be honored
-- Partially used items may receive partial refunds
-- Refunds are processed according to platform policies
+### Settlement Multipliers
+- A Bonus Round multiplier (x2 to x32) applies only to rounds you win, not to rounds you lose.
+
+### Payments and Ads
+- As of the effective date, the Service has no in-app purchases, subscriptions, or advertising, and no fee. If we introduce any, we will announce it in the app first and revise these Terms.
 
 ---
 
@@ -44,23 +44,24 @@ ramsbaby ("we", "us") provides:
 
 You agree NOT to:
 
-- ❌ Use another person's account
-- ❌ Exploit bugs or hack the Service
-- ❌ Obtain Game Money through fraudulent means
+- ❌ Use another person's device or data without permission
+- ❌ Exploit bugs, hack, or tamper with / repackage the app
+- ❌ Obtain or manipulate Game Money by fraudulent means
+- ❌ Buy, sell, exchange for cash or goods, or transfer Game Money between users, or attempt to
+- ❌ Use Game Money or game results for bets involving real money or goods
 - ❌ Interfere with Service operations
 - ❌ Engage in illegal activities
 
 ---
 
-## 5. Account Suspension
+## 5. Use Restrictions
 
-We may suspend accounts for violations:
+If you violate Section 4, we may take the following actions:
 
-| Violation Level | Action |
-|----------------|--------|
-| Warning | 7-day suspension |
-| Serious violation | 30-day suspension |
-| Repeated violations | Permanent ban |
+- Stop responding to your inquiries and stop providing updates to you
+- Report the violation to the store operator
+
+The Service has no accounts or sign-up, and Game Money is stored only on your device, so we do not block access from a server and we do not delete or reclaim Game Money. Buying or selling Game Money, or betting real money or goods (items 4 and 5 of Section 4), may result in legal liability under the Korean Game Industry Promotion Act, the Criminal Act, and other applicable law. You may object by email.
 
 ---
 
@@ -72,14 +73,10 @@ We may suspend accounts for violations:
 
 ---
 
-## 7. Gambling Disclaimer
+## 7. Simulated Gambling Notice
 
-> **This is NOT a gambling application.**
-
-- No real money is wagered or won
-- Game Money has no cash value
-- This game is for entertainment purposes only
-- Players must be 14 years or older
+- The Service simulates a card game that is played for money in real life, using only Game Money.
+- No real money is wagered or won, and Game Money has no cash value.
 
 ---
 
@@ -98,4 +95,13 @@ These Terms are governed by the laws of the Republic of Korea.
 
 ---
 
-*Last Updated: 2026-01-04*
+## 10. Revision History
+
+| Version | Effective Date | Summary |
+|---------|----------------|---------|
+| 1.1 | 2026-12-08 | Removed in-app purchase and premium provisions (no purchases or ads now), clarified the ban on exchanging, transferring, or trading Game Money, added Bonus Round multiplier rule, reworked use restrictions to fit an app with no accounts |
+| 1.0 | 2026-01-04 | Initial version |
+
+---
+
+*Last Updated: 2026-12-08*
